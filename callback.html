@@ -4,6 +4,6 @@
 // Forwards the TikTok OAuth result to the local app running on the owner's computer.
 var q = location.search;
 if (q.indexOf('code=') > -1 || q.indexOf('error=') > -1) {
-  location.replace('http://127.0.0.1:8765/callback' + q);
+  location.replace('http://127.0.0.1:8770/callback' + q);
 } else { document.getElementById('m').textContent = 'No login data.'; }
 </script></body></html>
